@@ -176,7 +176,7 @@ Gets the data structure of the authenticated user from **XsollaLoginController**
 |Return remember me value|Returns the value of the **Remember me** checkbox ticked during authentication. If the checkbox is ticked, the user data will automatically be inserted to the authentication interface from cache.|
 
 <details><summary>Example</summary>
-  <img src="Documentation/req_get_login_data.png"></img>
+  <img src="https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/req_get_login_data.png"></img>
 </details>
 
 ### Drop Login Data
@@ -192,7 +192,7 @@ Gets Xsolla Login Settings described in the [table](#installing-and-setting-up-t
 Resets the user password. The user will receive a password change verification [message](https://developers.xsolla.com/recipes/login/email-customization/).
 
 <details><summary>Example</summary>
-  <img src="Documentation/req_reset.png"></img>
+  <img src="https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/req_reset.png"></img>
 </details>
 
 ### JWT Validation
