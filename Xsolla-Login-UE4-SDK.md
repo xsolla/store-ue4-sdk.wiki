@@ -121,7 +121,7 @@ Adds a new user to the database.
 |Callback failed   |Request to sign up the user is failed.                     |
 
 <details><summary>Example</summary>
-  <img src="Documentation/req_registrate.png"></img>
+  <img src="https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/req_registrate.png"></img>
 </details>
 
 #### Authenticate User
@@ -144,7 +144,7 @@ Authenticates the user by the username and password specified via authorization 
 |Callback failed   |Request to authenticate the user is failed.                |
 
 <details><summary>Example</summary>
-  <img src="Documentation/req_auth.png"></img>
+  <img src="https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/req_auth.png"></img>
 </details>
 
 #### Validate Token
