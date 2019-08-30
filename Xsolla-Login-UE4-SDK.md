@@ -89,7 +89,7 @@ Processing of events is already set up in the integration demo. You can use it a
 To try the demo widget in the UE project:
 1. Open your UE project in Unreal Editor.
 2. Go to **Blueprints** > **Open Level Blueprint** and add nodes as shown in the picture below:
-![SCREENSHOT](Documentation/use_demo_widget.png)
+![SCREENSHOT](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/use_demo_widget.png)
 3. Compile the Blueprint/C++ class and play the level.
 
 You can also use your own authorization interface and set up your own project’s events as follows: 
