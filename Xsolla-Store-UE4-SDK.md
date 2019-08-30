@@ -246,7 +246,7 @@ Get list of cached virtual items filtered by Category.
 | GroupFilter   |string | Group id to filter by. Leave empty to get **all items**                   |
 
 <details><summary>Example</summary>
-  <img src="Documentation/store_getvirtualitems.png"></img>
+  <img src="https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/store_getvirtualitems.png"></img>
 </details>
 
 #### Get Virtual Items Without Group
@@ -258,11 +258,11 @@ Get list of cached virtual items without any Category provided.
 Get all cached items data, including groups info.
 
 <details><summary>Example: Get all items info</summary>
-  <img src="Documentation/store_getitemsdata.png"></img>
+  <img src="https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/store_getitemsdata.png"></img>
 </details>
 
 <details><summary>Example: Get groups info</summary>
-  <img src="Documentation/store_getitemsgroups.png"></img>
+  <img src="https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/store_getitemsgroups.png"></img>
 </details>
 
 #### Get Cart
@@ -270,7 +270,7 @@ Get all cached items data, including groups info.
 Get cached cart data.
 
 <details><summary>Example</summary>
-  <img src="Documentation/store_getcart.png"></img>
+  <img src="https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/store_getcart.png"></img>
 </details>
 
 #### Get Inventory
@@ -278,7 +278,7 @@ Get cached cart data.
 Get cached inventory data.
 
 <details><summary>Example</summary>
-  <img src="Documentation/store_getinventory.png"></img>
+  <img src="https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/store_getinventory.png"></img>
 </details>
 
 #### Get Pending Paystation Url
@@ -304,6 +304,6 @@ Format store price using [currency-format library](https://github.com/xsolla/cur
 | Currency      |string | Currencty to apply                                                        |
 
 <details><summary>Example</summary>
-  <img src="Documentation/store_formatprice.png"></img>
+  <img src="https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/store_formatprice.png"></img>
 </details>
 
