@@ -205,7 +205,7 @@ Update cart content.
 | :---          | :---  | :---                                                                      |
 | AuthToken     |string | User authorization token. **Required.**                                   |
 
-#### Add To art
+#### Add To Cart
 
 Add an item to the cart and change its quantity.
 
