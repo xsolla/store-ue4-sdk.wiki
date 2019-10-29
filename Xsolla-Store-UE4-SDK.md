@@ -62,7 +62,7 @@ To configure via [Unreal Engine Marketplace](https://www.unrealengine.com/market
 9. Go to **Content Browser > Xsolla Content > Maps** and launch the **Demo** map of the game. 
 10. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
 11. Design the user interface following the [documentation](https://docs.unrealengine.com/en-US/Engine/UMG/index.html).
-12. Set up [events processing](https://github.com/Anna7744/SummerSchool/wiki/Xsolla-Login-UE4-SDK#setting-up-events-processing).
+12. Set up [events processing](https://github.com/xsolla/store-ue4-sdk/wiki/Xsolla-Login-UE4-SDK#setting-up-events-processing).
 13. Go to **Content Browser > Xsolla Content > Demo > Maps > Demo_Login**  and create a new user. The user’s email must match the Owner’s email at **Publisher Account > Company settings > Users**. Check for confirmation email.
 14. [Test the payment process](#testing-the-payment-process).
 
@@ -81,7 +81,7 @@ To configure via Github repository:
 8. Go to **Content Browser > Xsolla Content > Maps** and launch the **Demo** map of the game.
 9. Use [JWT validation](#jwt-validation) to make authentication more secure (optional).
 10. Design the user interface following the [documentation](https://docs.unrealengine.com/en-US/Engine/UMG/index.html).
-11. Set up [events processing](#setting-up-events-processing).
+11. Set up [events processing](https://github.com/xsolla/store-ue4-sdk/wiki/Xsolla-Login-UE4-SDK#setting-up-events-processing).
 12. Go to **Content Browser > Xsolla Content > Demo > Maps > Demo_Login**  and create a new user. The user’s email must match the Owner’s email at **Publisher Account > Company settings > Users**. Check for confirmation email.
 13. [Test the payment process](#testing-the-payment-process).
 
