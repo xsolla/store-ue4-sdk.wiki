@@ -1,4 +1,4 @@
-Xsolla Store UE4 SDK is used to integrate [Xsolla Store API](https://storeapi.docs.stoplight.io/) methods with apps based on [Unreal Engine](https://www.unrealengine.com/).
+Xsolla Store UE4 SDK is used to integrate [Xsolla Store API](https://developers.xsolla.com/store-api/) methods with apps based on [Unreal Engine](https://www.unrealengine.com/).
 
 Before using the plugin, you need to set up Store and Login in your Publisher Account.
 For the integration you will need **Project ID**, shown in Project settings >Project ID and **Login ID**, shown in Login settings > Login ID in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
