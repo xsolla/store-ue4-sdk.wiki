@@ -128,47 +128,30 @@ You can also use your own authentication interface and set up your own projectâ€
 
 
 ## Xsolla Login SDK Nodes
-Xsolla Login UE4 SDK provides the following nodes:
-  * [Xsolla Login Subsystem](#xsolla-login-subsystem)
-  * [Initialize](#initialize)
-  * [Sign up User](#sign-up-user)
-  * [Authenticate User](#authenticate-user)
-  * [Reset User Password](#reset-user-password)
-  * [Validate Token](#validate-token)
-  * [Get Social Authentication URL](#get-social-authentication-url)
-  * [Launch Social Authentication](#launch-social-authentication)
-  * [Set Token](#set-token)
-  * [Authenticate With Session Ticket](#authenticate-with-session-ticket)
-  * [Update User Attributes](#update-user-attributes)
-  * [Modify User Attributes](#modify-user-attributes)
-  * [Remove User Attributes](#remove-user-attributes)
-  * [Get Login Data](#get-login-data)
-  * [Drop Login Data](#drop-login-data)
-  * [Get Login Settings](#get-login-settings)
-  * [Get Token Parameter](#get-token-parameter)
-  * [Get Pending Social Authentication URL](#get-pending-social-authentication-url)
-  * [Get User Attributes](#get-user-attributes)
-  * [Get Session Ticket](#get-session-ticket)
+<!----- Xsolla Login UE4 SDK provides the following groups of nodes:
+  * [](#)
+----->
 
-### Xsolla Login Subsystem
+<details>
+<summary><strong>Xsolla Login Subsystem</strong></summary>
 
 Node to access Login SDK functionality.
 
 
 
 ![Xsolla_Login_Subsystem_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login1.png "Xsolla_Login_Subsystem_Blueprint")
+</details>
 
 
-
-### Initialize
+<details>
+<summary><strong>Initialize</strong></summary>
 
 Initialize the subsystem with provided Project ID and Login ID. Used to override project settings.
 
 
 ![Initialize_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login2.png "Initialize_Blueprint")
 
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -179,7 +162,8 @@ Initialize the subsystem with provided Project ID and Login ID. Used to override
 
 
 
-### Sign up User
+<details>
+<summary><strong>Sign up User</strong></summary>
 
 
 Adds a new user to the database.
@@ -187,9 +171,7 @@ Adds a new user to the database.
 
 ![Sign_Up_User_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login3.png "Sign_Up_User_Blueprint")
 
-
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -201,7 +183,8 @@ Adds a new user to the database.
 
 </details>
 
-### Authenticate User
+<details>
+<summary><strong>Authenticate User</strong></summary>
 
 
 Authenticates the user by the username and password specified via the authentication interface.
@@ -209,9 +192,7 @@ Authenticates the user by the username and password specified via the authentica
 
 ![Authenticate_User_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login4.png "Authenticate_User_Blueprint")
 
-
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -222,7 +203,8 @@ Authenticates the user by the username and password specified via the authentica
 |bRememberMe<br>**boolean**|Whether the user agrees to save the authentication data. Default is 'false'.|
 </details>
 
-### Reset User Password
+<details>
+<summary><strong>Reset User Password</strong></summary>
 
 
 Resets the user password. The user will receive a password change verification [message](https://developers.xsolla.com/recipes/login/email-customization/).
@@ -230,9 +212,7 @@ Resets the user password. The user will receive a password change verification [
 
 ![Reset_User_Password_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login5.png "Reset_User_Password_Blueprint")
 
-
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -242,13 +222,13 @@ Resets the user password. The user will receive a password change verification [
 </details>
 
 
-### Validate Token
+<details>
+<summary><strong>Validate Token</strong></summary>
 
 
 Validates if the JWT generated for the successfully authenticated user is not expired.
 
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -257,15 +237,15 @@ Validates if the JWT generated for the successfully authenticated user is not ex
 </details>
 
 
-### Get Social Authentication URL
+<details>
+<summary><strong>Get Social Authentication URL</strong></summary>
 
 Gets the URL for authentication via the specified social network.
 
 ![Get_Social_Authentication_URL_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login6.png "Get_Social_Authentication_URL_Blueprint")
 
 
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -275,24 +255,21 @@ Gets the URL for authentication via the specified social network.
 </details>
 
 
-### Launch Social Authentication
+<details>
+<summary><strong>Launch Social Authentication</strong></summary>
 
 Opens social authentication URL in browser.
 
 ![Launch_Social_Authentication_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login7.png "Launch_Social_Authentication_Blueprint")
 
-
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
 |SocialAuthenticationUrl<br>**string**|URL with a social network authentication form.|
 |bRememberMe<br>**boolean**|Whether the user agrees to save the authentication data. Default is 'false'.|
-</details>
 
-<details>
-<summary><i>Outputs</i></summary>
+<i>Outputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -300,16 +277,15 @@ Opens social authentication URL in browser.
 </details>
 
 
-###  Set Token
+<details>
+<summary><strong>Set Token</strong></summary>
 
 
 Sets a new value of a JWT (used when the JWT is obtained via social network authentication or in a different way).
 
 ![Set_Token_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login8.png "Set_Token_Blueprint")
 
-
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -317,16 +293,15 @@ Sets a new value of a JWT (used when the JWT is obtained via social network auth
 
 </details>
 
-### Authenticate With Session Ticket
+<details>
+<summary><strong>Authenticate With Session Ticket</strong></summary>
 
 
 Authenticates users by exchanging platform specific session ticket to a JWT.
 
 ![Authenticate_With_Session_Ticket_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login9.png "Authenticate_With_Session_Ticket_Blueprint")
 
-
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -338,18 +313,14 @@ Authenticates users by exchanging platform specific session ticket to a JWT.
 </details>
 
 
-### Update User Attributes
+<details>
+<summary><strong>Update User Attributes</strong></summary>
 
 Updates locally cached list of user attributes.
 
-
-
-
 ![Update_User_Attributes_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login10.png "Update_User_Attributes_Blueprint")
 
-
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -360,7 +331,8 @@ Updates locally cached list of user attributes.
 |ErrorCallback|Callback function called after the request resulted with an error.|
 </details>
 
-### Modify User Attributes
+<details>
+<summary><strong>Modify User Attributes</strong></summary>
 
 Modifies the list of user attributes by creating/editing its items.
 
@@ -368,8 +340,7 @@ Modifies the list of user attributes by creating/editing its items.
 ![Modify_User_Attributes_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login11.png "Modify_User_Attributes_Blueprint")
 
 
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -381,14 +352,14 @@ Modifies the list of user attributes by creating/editing its items.
 </details>
 
 
-### Remove User Attributes
+<details>
+<summary><strong>Remove User Attributes</strong></summary>
 
 Removes user attributes with specified keys.
 
 ![Remove_User_Attributes_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login12.png "Remove_User_Attributes_Blueprint")
 
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -399,17 +370,15 @@ Removes user attributes with specified keys.
 </details>
 
 
-### Get Login Data
+<details>
+<summary><strong>Get Login Data</strong></summary>
 
 
 Gets the user login state data.
 
 ![Get_Login_Data_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login13.png "Get_Login_Data_Blueprint")
 
-
-
-<details>
-<summary><i>Login data structure fields</i></summary>
+<i>Login data structure fields</i><
 
 |Name|Description|
 |:---|:----------|
@@ -420,19 +389,18 @@ Gets the user login state data.
 </details>
 
 
-### Drop Login Data
-
-
+<details>
+<summary><strong>Drop Login Data</strong></summary>
 Drops cache and cleanup login data.
+</details>
 
+<details>
+<summary><strong>Get Login Settings</strong></summary>
+Gets Xsolla Login Settings described in the <a href="#xsolla-login-settings">table</a>.
+</details>
 
-### Get Login Settings
-
-Gets Xsolla Login Settings described in the [table](#Xsolla-Login-Settings).
-
-
-### Get Token Parameter
-
+<details>
+<summary><strong>Get Token Parameter</strong></summary>
 
 Gets the value of a specified JWT token parameter.
 
@@ -441,18 +409,15 @@ Gets the value of a specified JWT token parameter.
 ![Get_Token_Parameter_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login14.png "Get_Token_Parameter_Blueprint")
 
 
-<details>
-<summary><i>Inputs</i></summary>
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
 |Token<br>**string**|User authorization token.|
 |Parameter<br>**string**|Name of parameter which value should be extracted from a token.|
-</details>
 
 
-<details>
-<summary><i>Outputs</i></summary>
+<i>Outputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -461,16 +426,15 @@ Gets the value of a specified JWT token parameter.
 
 
 
-### Get Pending Social Authentication URL
+<details>
+<summary><strong>Get Pending Social Authentication URL</strong></summary>
 
 Gets a pending social authentication URL to be opened in the browser.
 
 
 ![Get_Pending_Social_Authentication_URL_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login15.png "Get_Pending_Social_Authentication_URL_Blueprint")
 
-
-<details>
-<summary><i>Outputs</i></summary>
+<i>Outputs</i>
 
 |Name|Description|
 |:---|:----------|
@@ -479,27 +443,30 @@ Gets a pending social authentication URL to be opened in the browser.
 
 
 
-### Get User Attributes
+<details>
+<summary><strong>Get User Attributes</strong></summary>
 
 Gets a list of locally cached user attributes.
 
 
-![Get_User_Attributes_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login16.png "Get_User_Attributes_Blueprint")
+![Get User Attributes_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login16.png "Get User Attributes_Blueprint")
 
-<details>
-<summary><i>Outputs</i></summary>
+
+<i>Outputs</i>
 |Name|Description|
 |:---|:----------|
 |Return Value<br>**array**|List of locally cached user attributes.|
+
 </details>
 
 
 
-### Get Session Ticket
+<details>
+<summary><strong>Get Session Ticket</strong></summary>
 
 Gets platform specific authentication session ticket to verify user identity.
 
 
 ![Get_Session_Ticket_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login17.png "Get_Session_Ticket_Blueprint")
 
-
+</details>
