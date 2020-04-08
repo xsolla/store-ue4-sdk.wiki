@@ -123,7 +123,7 @@ You can also use your own authentication interface and set up your own projectâ€
 1. Open your UE project in Unreal Editor.
 2. Follow [documentation](https://docs.unrealengine.com/en-us/Engine/UMG) to add and design the interface for user authentication.
 3. Open the authentication interface in the **Graph** view.
-4. Add and set up [Xsolla SDK nodes](#Xsolla Login SDK Nodes) described below.
+4. Add and set up [Xsolla SDK nodes](#Xsolla-Login-SDK-Nodes) described below.
 5. Compile the Blueprint/C++ class and play the level.
 
 
