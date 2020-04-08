@@ -128,21 +128,25 @@ You can also use your own authentication interface and set up your own project�
 
 
 ## Xsolla Login SDK Nodes
-<!----- Xsolla Login UE4 SDK provides the following groups of nodes:
-  * [](#)
------>
+Xsolla Login UE4 SDK provides the following groups of nodes:
+  * [Xsolla Login Subsystem](#xsolla-login-subsystem)
+  * [Initialize](#initialize)
+  * [Basic Registration and Authentication](#basic-registration-and-authentication)
+  * [Cross-authentication](#cross-authentication)
+  * [Authentication via Social Networks](#authentication-via-social-networks)
+  * [User’s Attributes](#user-s-attributes)
+  * [Utilities and Other](#utilities-and-other)
 
+### Xsolla Login Subsystem
 <details>
 <summary><strong>Xsolla Login Subsystem</strong></summary>
 
 Node to access Login SDK functionality.
 
-
-
 ![Xsolla_Login_Subsystem_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login1.png "Xsolla_Login_Subsystem_Blueprint")
 </details>
 
-
+### Initialize
 <details>
 <summary><strong>Initialize</strong></summary>
 
@@ -160,6 +164,7 @@ Initialize the subsystem with provided Project ID and Login ID. Used to override
 
 </details>
 
+### Basic Registration and Authentication
 
 
 <details>
@@ -221,22 +226,65 @@ Resets the user password. The user will receive a password change verification [
 |ErrorCallback|Callback function called after the request resulted with an error.|
 </details>
 
+<details>
+<summary><strong>Get Login Data</strong></summary>
+
+
+Gets the user login state data.
+
+![Get_Login_Data_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login13.png "Get_Login_Data_Blueprint")
+
+<i>Login data structure fields</i><
+
+|Name|Description|
+|:---|:----------|
+|Return JWT value|Returns the value of the JWT generated for a successfully authenticated user.|
+|Return username value|Returns the value of the username inputted during authentication.|
+|Return password value|Returns the value of the password inputted during authentication.|
+|Return remember me value|Returns the value of the **Remember me** checkbox ticked during authentication. If the checkbox is ticked, the user data will automatically be inserted to the authentication interface from cache.|
+</details>
+
 
 <details>
-<summary><strong>Validate Token</strong></summary>
+<summary><strong>Drop Login Data</strong></summary>
+Drops cache and cleanup login data.
+</details>
 
 
-Validates if the JWT generated for the successfully authenticated user is not expired.
+
+### Cross-authentication
+
+<details>
+<summary><strong>Get Session Ticket</strong></summary>
+
+Gets platform specific authentication session ticket to verify user identity.
+
+
+![Get_Session_Ticket_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login17.png "Get_Session_Ticket_Blueprint")
+
+</details>
+
+<details>
+<summary><strong>Authenticate With Session Ticket</strong></summary>
+
+
+Authenticates users by exchanging platform specific session ticket to a JWT.
+
+![Authenticate_With_Session_Ticket_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login9.png "Authenticate_With_Session_Ticket_Blueprint")
 
 <i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
-|SuccessCallback|Callback function called after successful token validation.|
+|ProviderName<br>**string**|Platform which the session ticket was obtained on.|
+|SessionTicket<br>**string**|Session ticket.|
+|AppId<br>**string**|Platform application identifier.|
+|SuccessCallback|Callback function called after successful user authentication with a platform session ticket. Authentication data including the JWT will be received.|
 |ErrorCallback|Callback function called after the request resulted with an error.|
 </details>
 
-
+### Authentication via Social Networks
+**Note:** For now, only authorization through Steam is supported.
 <details>
 <summary><strong>Get Social Authentication URL</strong></summary>
 
@@ -276,43 +324,22 @@ Opens social authentication URL in browser.
 |BrowserWidget<br>**UserWidget**|Widget to represent the social network authentication form. Can be set in project settings.|
 </details>
 
-
 <details>
-<summary><strong>Set Token</strong></summary>
+<summary><strong>Get Pending Social Authentication URL</strong></summary>
+
+Gets a pending social authentication URL to be opened in the browser.
 
 
-Sets a new value of a JWT (used when the JWT is obtained via social network authentication or in a different way).
+![Get_Pending_Social_Authentication_URL_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login15.png "Get_Pending_Social_Authentication_URL_Blueprint")
 
-![Set_Token_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login8.png "Set_Token_Blueprint")
-
-<i>Inputs</i>
+<i>Outputs</i>
 
 |Name|Description|
 |:---|:----------|
-|Token<br>**string**|User authentication token.|
-
+|Return Value<br>**string**|Pending social authentication URL to be opened in the browser.|
 </details>
 
-<details>
-<summary><strong>Authenticate With Session Ticket</strong></summary>
-
-
-Authenticates users by exchanging platform specific session ticket to a JWT.
-
-![Authenticate_With_Session_Ticket_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login9.png "Authenticate_With_Session_Ticket_Blueprint")
-
-<i>Inputs</i>
-
-|Name|Description|
-|:---|:----------|
-|ProviderName<br>**string**|Platform which the session ticket was obtained on.|
-|SessionTicket<br>**string**|Session ticket.|
-|AppId<br>**string**|Platform application identifier.|
-|SuccessCallback|Callback function called after successful user authentication with a platform session ticket. Authentication data including the JWT will be received.|
-|ErrorCallback|Callback function called after the request resulted with an error.|
-</details>
-
-
+### User’s Attributes
 <details>
 <summary><strong>Update User Attributes</strong></summary>
 
@@ -369,34 +396,58 @@ Removes user attributes with specified keys.
 |ErrorCallback|Callback function called after the request resulted with an error.|
 </details>
 
+<details>
+<summary><strong>Get User Attributes</strong></summary>
+
+Gets a list of locally cached user attributes.
+
+
+![Get User Attributes_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login16.png "Get User Attributes_Blueprint")
+
+
+<i>Outputs</i>
+|Name|Description|
+|:---|:----------|
+|Return Value<br>**array**|List of locally cached user attributes.|
+
+</details>
+
+### Utilities and Other
 
 <details>
-<summary><strong>Get Login Data</strong></summary>
+<summary><strong>Validate Token</strong></summary>
 
 
-Gets the user login state data.
+Validates if the JWT generated for the successfully authenticated user is not expired.
 
-![Get_Login_Data_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login13.png "Get_Login_Data_Blueprint")
-
-<i>Login data structure fields</i><
+<i>Inputs</i>
 
 |Name|Description|
 |:---|:----------|
-|Return JWT value|Returns the value of the JWT generated for a successfully authenticated user.|
-|Return username value|Returns the value of the username inputted during authentication.|
-|Return password value|Returns the value of the password inputted during authentication.|
-|Return remember me value|Returns the value of the **Remember me** checkbox ticked during authentication. If the checkbox is ticked, the user data will automatically be inserted to the authentication interface from cache.|
+|SuccessCallback|Callback function called after successful token validation.|
+|ErrorCallback|Callback function called after the request resulted with an error.|
 </details>
 
 
 <details>
-<summary><strong>Drop Login Data</strong></summary>
-Drops cache and cleanup login data.
+<summary><strong>Set Token</strong></summary>
+
+
+Sets a new value of a JWT (used when the JWT is obtained via social network authentication or in a different way).
+
+![Set_Token_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login8.png "Set_Token_Blueprint")
+
+<i>Inputs</i>
+
+|Name|Description|
+|:---|:----------|
+|Token<br>**string**|User authentication token.|
+
 </details>
 
 <details>
 <summary><strong>Get Login Settings</strong></summary>
-Gets Xsolla Login Settings described in the <a href="#xsolla-login-settings">table</a>.
+Gets Xsolla Login Settings described in the [table](#Xsolla-Login-Settings).
 </details>
 
 <details>
@@ -422,51 +473,4 @@ Gets the value of a specified JWT token parameter.
 |Name|Description|
 |:---|:----------|
 |Return Value<br>**string**|Token parameter value.|
-</details>
-
-
-
-<details>
-<summary><strong>Get Pending Social Authentication URL</strong></summary>
-
-Gets a pending social authentication URL to be opened in the browser.
-
-
-![Get_Pending_Social_Authentication_URL_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login15.png "Get_Pending_Social_Authentication_URL_Blueprint")
-
-<i>Outputs</i>
-
-|Name|Description|
-|:---|:----------|
-|Return Value<br>**string**|Pending social authentication URL to be opened in the browser.|
-</details>
-
-
-
-<details>
-<summary><strong>Get User Attributes</strong></summary>
-
-Gets a list of locally cached user attributes.
-
-
-![Get User Attributes_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login16.png "Get User Attributes_Blueprint")
-
-
-<i>Outputs</i>
-|Name|Description|
-|:---|:----------|
-|Return Value<br>**array**|List of locally cached user attributes.|
-
-</details>
-
-
-
-<details>
-<summary><strong>Get Session Ticket</strong></summary>
-
-Gets platform specific authentication session ticket to verify user identity.
-
-
-![Get_Session_Ticket_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login17.png "Get_Session_Ticket_Blueprint")
-
 </details>
