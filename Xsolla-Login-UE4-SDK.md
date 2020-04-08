@@ -1,5 +1,5 @@
 ## Contents
-- [Main Info](#Main-Info)
+- [Overview](#Overview)
 - [Integration](#integration)
 - [Demo](#demo)
 - [Installing the Plugin](#installing-the-plugin)
@@ -7,7 +7,7 @@
 - [Setting up Events Processing](#setting-up-events-processing)
 - [Xsolla Login SDK Nodes](#xsolla-login-sdk-nodes)
 
-## Main Info
+## Overview
 Xsolla Login UE4 SDK is used to integrate [Xsolla Login API](https://developers.xsolla.com/api/v2/login/) methods with apps based on [Unreal Engine](https://www.unrealengine.com/).
 
 Main features:
