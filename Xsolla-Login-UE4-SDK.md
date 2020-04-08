@@ -1,4 +1,5 @@
 ## Contents
+- [Main Info](#Main-Info)
 - [Integration](#integration)
 - [Demo](#demo)
 - [Installing the Plugin](#installing-the-plugin)
@@ -80,8 +81,8 @@ To set up the plugin:
 5. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Conten**t and **Show Plugin Content**checkboxes.
 6. Go to **Content Browser > Xsolla Content > Maps** and launch the **Demo_Login** map of the game.
 7. Customize the integration demo settings if needed:
-    3. Customize the user interface following the [documentation](https://docs.unrealengine.com/en-US/Engine/UMG/index.html).
-    4. Set up [events processing](#Setting-up-Events-Processing).
+    1. Customize the user interface following the [documentation](https://docs.unrealengine.com/en-US/Engine/UMG/index.html).
+    2. Set up [events processing](#Setting-up-Events-Processing).
 
 ### Xsolla Login Settings
 
