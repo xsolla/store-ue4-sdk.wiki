@@ -92,15 +92,14 @@ To set up the plugin:
     1. Compile your UE project.
     2. Go to the Content Browser and add a New C++ Class with the None parent node.
 3. Go to **Settings > Plugins > Installed >Xsolla SDK**, put the tick to the **Enabled** checkbox, and save the settings by clicking the **Restart Now** button.
-4. Go to **Settings > Project Settings > Plugins > Xsolla Login** and fill in the **Login ID** found in **Publisher Account > Login settings > Login ID** in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
-5. Go to **Settings > Project Settings > Plugins > Xsolla Login** and fill in the **Project ID** found in **Publisher Account > Project settings > Project ID** and the **Login ID** found in **Publisher Account > Login settings > Login ID** in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
-6. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Content** and **Show Plugin Content** checkbox.
-7. Go to **Content Browser > Xsolla Content > Maps**and launch the Demo map of the game.
-8. Customize the integration demo settings if needed:
+4. Go to **Settings > Project Settings > Plugins > Xsolla Login** and fill in the **Project ID** found in **Publisher Account > Project settings > Project ID** and the **Login ID** found in **Publisher Account > Login settings > Login ID** in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
+5. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Content** and **Show Plugin Content** checkbox.
+6. Go to **Content Browser > Xsolla Content > Maps**and launch the Demo map of the game.
+7. Customize the integration demo settings if needed:
     1. Follow [documentation](https://docs.unrealengine.com/en-US/Engine/UMG/index.html) to customize the user interface.
     2. Set up [events processing](#Settingup-Events-Processing).
-9. Go to **Content Browser > Xsolla Content > Demo > Maps > Demo_Login** and create a new user. Check for confirmation email.
-10. [Test the payment process](#Testing-the-Payment-Process).
+8. Go to **Content Browser > Xsolla Content > Demo > Maps > Demo_Login** and create a new user. Check for confirmation email.
+9. [Test the payment process](#Testing-the-Payment-Process).
 
 ## Setting up Events Processing
 
