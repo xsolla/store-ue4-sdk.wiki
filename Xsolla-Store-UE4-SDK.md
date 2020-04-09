@@ -21,8 +21,7 @@ The solution is used for:
 *   managing your in-game store
 *   selling virtual items
 *   managing user inventory
-*   managing user attributes
-*   cross-platform account linking. To enable this feature, please email the Xsolla integration team ([integration@xsolla.com](mailto:integration@xsolla.com)).
+*   managing virtual currencies.
 
 
 ## Integration
