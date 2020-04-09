@@ -17,6 +17,7 @@ Main features:
 *   password reset
 *   authentication via Steam session_ticket
 *   authentication through Steam account by opening a login form in the in-game browser
+*   managing user attributes
 *   cross-platform account linking. To enable this feature, please email the Xsolla integration team ([integration@xsolla.com](mailto:integration@xsolla.com)).
 
 The solution is used for:
