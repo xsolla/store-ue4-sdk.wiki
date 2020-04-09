@@ -93,7 +93,7 @@ To set up the plugin:
     2. Go to the Content Browser and add a New C++ Class with the None parent node.
 3. Go to **Settings > Plugins > Installed >Xsolla SDK**, put the tick to the **Enabled** checkbox, and save the settings by clicking the **Restart Now** button.
 4. Go to **Settings > Project Settings > Plugins > Xsolla Login** and fill in the **Login ID** found in **Publisher Account > Login settings > Login ID** in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
-5. Go to **Settings > Project Settings > Plugins > Xsolla Login** and fill in the **Project ID** found in **Publisher Account > Project settings > Project ID** and the **Login ID** found in **Publisher Account > Login settings > Login ID**in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
+5. Go to **Settings > Project Settings > Plugins > Xsolla Login** and fill in the **Project ID** found in **Publisher Account > Project settings > Project ID** and the **Login ID** found in **Publisher Account > Login settings > Login ID** in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
 6. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Content** and **Show Plugin Content** checkbox.
 7. Go to **Content Browser > Xsolla Content > Maps**and launch the Demo map of the game.
 8. Customize the integration demo settings if needed:
