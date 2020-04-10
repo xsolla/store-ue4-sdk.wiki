@@ -235,7 +235,7 @@ Gets the user login state data.
 
 ![Get_Login_Data_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login13.png "Get_Login_Data_Blueprint")
 
-<i>Login data structure fields</i><
+<i>Login data structure fields</i>
 
 |Name|Description|
 |:---|:----------|
