@@ -78,7 +78,7 @@ To set up the plugin:
     1. Compile your UE project.
     2. Go to the **Content Browser** and add a New C++ Class with the None parent node.
 3. Go to **Settings > Plugins > Installed > Xsolla SDK**, put the tick to the **Enabled** checkbox, and save the settings by clicking the **Restart Now** button.
-4. Go to **Settings > Project Settings > Plugins > Xsolla Login** and fill in the **Login ID** found in **Publisher Account > Login settings > Login ID** in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format. Set up [other parameters](#Xsolla-Login-Settings) if needed.
+4. Go to **Settings > Project Settings > Plugins > Xsolla Login** and fill in the **Project ID** found in **Publisher Account > Project settings > Project ID** and the **Login ID** found in **Publisher Account > Login settings > Login ID** in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format. Set up [other parameters](#Xsolla-Login-Settings) if needed.
 5. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Conten**t and **Show Plugin Content**checkboxes.
 6. Go to **Content Browser > Xsolla Content > Maps** and launch the **Demo_Login** map of the game.
 7. Customize the integration demo settings if needed:
