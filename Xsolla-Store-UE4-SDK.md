@@ -97,7 +97,7 @@ To set up the plugin:
 5. Go to **Settings > Project Settings > Plugins > Xsolla Store** and fill in the Project ID found in **Publisher Account > Project settings > Project ID**.
 
 6. Go to **Content Browser > View Options** and put the ticks to the **Show Engine Content** and **Show Plugin Content** checkbox.
-7. Go to **Content Browser > Xsolla Content > Maps**and launch the Demo map of the game.
+7. Go to **Content Browser > Xsolla Content > Maps** and launch the Demo map of the game.
 8. Customize the integration demo settings if needed:
     1. Follow [documentation](https://docs.unrealengine.com/en-US/Engine/UMG/index.html) to customize the user interface.
     2. Set up [events processing](#Settingup-Events-Processing).
