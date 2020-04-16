@@ -66,7 +66,7 @@ To install the plugin via the Unreal Engine Marketplace:
 3. **Download** the plugin and **Install to Engine**.
 
 To install the plugin via the GitHub repository:
-1. **Clone or download** Xsolla Store plugin for UE repository on [Github](https://github.com/xsolla/store-ue4-sdk).
+1. Clone or download Xsolla Store plugin for UE repository on [Github](https://github.com/xsolla/store-ue4-sdk).
 2. Add a folder with Xsolla Store plugin for UE to your UE project.
 
 ## Setting up the Plugin
