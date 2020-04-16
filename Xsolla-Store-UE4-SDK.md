@@ -236,6 +236,7 @@ Gets all cached items data including groups info.
 
 ### Cart
 
+**Note:** Cart only works with items which prices are in real currency.
 
 <details>
 <summary><strong>Create Cart</strong></summary>
