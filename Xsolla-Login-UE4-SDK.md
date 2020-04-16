@@ -12,7 +12,7 @@ Xsolla Login UE4 SDK is used to integrate [Xsolla Login API](https://developers.
 
 Main features:
 *   authentication via login and password
-*   sign up
+*   signup
 *   email confirmation
 *   password reset
 *   authentication via Steam session_ticket
@@ -48,7 +48,7 @@ The integration demo is available in the **Content Browser > Xsolla Content > Ma
 Please note that the correct work of the demo maps is provided for the latest versions of UE.
 
 
- You can use it as an example. Default values for the **Demo_Login**map:
+ You can use it as an example. Default values for the **Demo_Login** map:
 *   login ID: e6dfaac6-78a8-11e9-9244-42010aa80004
 *   username: xsolla
 *   email: support@xsolla.com
@@ -91,7 +91,7 @@ To set up the plugin:
 |Parameter|Description|
 |:--------|:----------|
 |Login project ID|**Login ID** from your Publisher Account. **Required**.|
-|Callback URL|URL to redirect the user to after registration/authentication or password reset. Must be identical to the **Callback URL** specified in Publisher Account in **Login settings**.<br>**Required if there are several Callback URLs.**|
+|Callback URL|URL to redirect the user to after registration/authentication/password reset. Must be identical to the **Callback URL** specified in Publisher Account in **Login settings**.<br>**Required if there are several Callback URLs.**|
 |User data storage|The storage to save user data to. Must be 'Xsolla storage'.|
 |JWT validation URL|Server URL to validate the JWT on your side.<br>**Required if you want to have custom JWT validation**.|
 
@@ -113,7 +113,7 @@ Processing of the events is already set up in the integration demo. You can use 
 To try the demo widget in the UE project:
 
 1. Open your UE project in Unreal Editor.
-2. Go to **Blueprints > Open Level Blueprint**and add nodes as shown in the picture below: 
+2. Go to **Blueprints > Open Level Blueprint** and add nodes as shown in the picture below: 
 
 ![Adding_nodes](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login0.png "Adding_nodes")
 
@@ -142,7 +142,7 @@ Xsolla Login UE4 SDK provides the following groups of nodes:
 <details>
 <summary><strong>Xsolla Login Subsystem</strong></summary>
 
-Node to access Login SDK functionality.
+Provides access to Login SDK functionality.
 
 ![Xsolla_Login_Subsystem_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login1.png "Xsolla_Login_Subsystem_Blueprint")
 </details>
@@ -151,7 +151,7 @@ Node to access Login SDK functionality.
 <details>
 <summary><strong>Initialize</strong></summary>
 
-Initialize the subsystem with provided Project ID and Login ID. Used to override project settings.
+Initializes the subsystem with provided Project ID and Login ID. Used to override project settings.
 
 
 ![Initialize_Blueprint](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Login2.png "Initialize_Blueprint")
@@ -160,8 +160,8 @@ Initialize the subsystem with provided Project ID and Login ID. Used to override
 
 |Name|Description|
 |:---|:----------|
-|InProjectId<br>**string**|New project id value.|
-|InLoginProjectId<br>**string**|New login project id value.|
+|InProjectId<br>**string**|New project ID value.|
+|InLoginProjectId<br>**string**|New login project ID value.|
 
 </details>
 
@@ -222,7 +222,7 @@ Resets the user password. The user will receive a password change verification [
 
 |Name|Description|
 |:---|:----------|
-|Username<br>**string**|Username. **Required**|
+|Username<br>**string**|Username. **Required**.|
 |SuccessCallback|Callback function called after successful user password reset.|
 |ErrorCallback|Callback function called after the request resulted with an error.|
 </details>
@@ -242,7 +242,7 @@ Gets the user login state data.
 |Return JWT value|Returns the value of the JWT generated for a successfully authenticated user.|
 |Return username value|Returns the value of the username inputted during authentication.|
 |Return password value|Returns the value of the password inputted during authentication.|
-|Return remember me value|Returns the value of the **Remember me** checkbox ticked during authentication. If the checkbox is ticked, the user data will automatically be inserted to the authentication interface from cache.|
+|Return remember me value|Returns the value of the **Remember me** checkbox ticked during authentication. If the checkbox is ticked, the user data will be automatically inserted to the authentication interface from cache.|
 </details>
 
 
@@ -448,7 +448,7 @@ Sets a new value of a JWT (used when the JWT is obtained via social network auth
 
 <details>
 <summary><strong>Get Login Settings</strong></summary>
-Gets Xsolla Login Settings described in the [table](#Xsolla-Login-Settings).
+Gets Xsolla Login Settings described in the <a href="Xsolla-Login-Settings">table</a>.
 </details>
 
 <details>
