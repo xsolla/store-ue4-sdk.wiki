@@ -26,7 +26,7 @@ The solution is used for:
 
 ## Integration
 
-Before using the plugin, you need to set up Store and Login in your [Publisher Account](https://publisher.xsolla.com/signup?store_type=sdk). For the integration you will need **Project ID** found in **Project settings >Project ID** and **Login ID** found in **Login settings > Login ID** in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
+Before using the plugin, you need to set up Store and Login in your [Publisher Account](https://publisher.xsolla.com/signup?store_type=sdk). For the integration you will need **Project ID** found in **Project settings > Project ID** and **Login ID** found in **Login settings > Login ID** in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
 
 To integrate the Store UE4 SDK:
 
@@ -90,8 +90,8 @@ To set up the plugin:
 1. Open your UE project in Unreal Editor.
 2. **For Blueprint projects only:**
     1. Compile your UE project.
-    2. Go to the Content Browser and add a New C++ Class with the None parent node.
-3. Go to **Settings > Plugins > Installed >Xsolla SDK**, put the tick to the **Enabled** checkbox, and save the settings by clicking the **Restart Now** button.
+    2. Go to the **Content Browser** and add a **New C++ Class** with the **None** parent node.
+3. Go to **Settings > Plugins > Installed > Xsolla SDK**, put the tick to the **Enabled** checkbox, and save the settings by clicking the **Restart Now** button.
 4. Go to **Settings > Project Settings > Plugins > Xsolla Login** and fill in the **Project ID** found in **Publisher Account > Project settings > Project ID** and the **Login ID** found in **Publisher Account > Login settings > Login ID** in the [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) format.
 
 5. Go to **Settings > Project Settings > Plugins > Xsolla Store** and fill in the Project ID found in **Publisher Account > Project settings > Project ID**.
@@ -113,14 +113,14 @@ To set up the plugin:
 Processing of events is already set up in the integration demo. You can use it and change the settings appropriately:
 
 *   _If the plugin is installed from the Epic Games Launcher_, open your UE project in Unreal Editor and go to **Xsolla Content > Demo >W_Demo**.
-*   _If the plugin is installed from GitHub_, open your UE project in Unreal Editor and go to **Plugins > Xsolla > Content > Demo >W_Demo**.
+*   _If the plugin is installed from GitHub_, open your UE project in Unreal Editor and go to **Plugins > Xsolla > Content > Demo > W_Demo**.
 
 **Note:** If you could not find the files mentioned above in Unreal Editor, go to **View Options** and tick the **Show Plugin Content** box.
 
 
 To try the demo widget in the UE project:
 1. Open your UE project in Unreal Editor.
-2. Go to **Blueprints > Open Level Blueprint**and add nodes as shown in the picture below: 
+2. Go to **Blueprints > Open Level Blueprint** and add nodes as shown in the picture below: 
 
 ![Adding_nodes](https://github.com/xsolla/store-ue4-sdk/blob/develop/Documentation/Xsolla-Store0.png "Adding_nodes")
 
@@ -481,7 +481,7 @@ _Outputs_
 
 |Name|Description|
 |:------|:-------------|
-|BrowserWidget<br>**UserWidget**|Widget>**UserWidget**|Widget to represent payment form. Can be set in project settings.|
+|BrowserWidget<br>**UserWidget**|Widget > **UserWidget**|Widget to represent payment form. Can be set in project settings.|
 </details>
 
 
