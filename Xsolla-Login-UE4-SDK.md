@@ -44,6 +44,7 @@ To integrate the Login UE4 SDK:
 
 The integration demo is available in the **Content Browser > Xsolla Content > Maps** folder. You can use it as an example.
 
+By default, the demo uses the Xsolla **Login ID** of a pre-set Publisher Account project.
 
 Please note that the correct work of the demo maps is provided for the latest versions of UE.
 
