@@ -22,7 +22,7 @@ To try account linking in a demo project:
 11. Enter the received account linking code (see step [9](#s_9_getting_code)) and click **Confirm**.
 12. Now the platform account is linked to the main account. Make sure that the purchased item is available in the inventory of the demo map.
 13. <a name="s_13_getting_code"></a>Since this account is already linked to the main account, you can get the account linking code from it. Click **Get linking code**. Write down the received code.
-14. Set up the demo map to enter the application via another platform account (see step [2](#s_2_setting_platform_account)). The **Publishing platform** should be different from the one selected in step 2.
+14. Set up the demo map to enter the application via another platform account (see step [2](#s_2_setting_platform_account)). The **Publishing platform** should be different from the one selected in step [2](#s_2_setting_platform_account).
 15. Start the **Demo_Login** demo map from the **Content Browser > Xsolla Content > Maps** folder.
 16. Make sure the player’s inventory is empty.
 17. Click **Account linking**. Stay in the UE demo map.
