@@ -55,6 +55,8 @@ Please note that the correct work of the demo maps is provided for the latest ve
 *   email: support@xsolla.com
 *   password: xsolla
 
+Follow the [[instructions|How-to-Try-Account-Linking-in-Demo]] to try the account linking feature.
+
 ## Installing the Plugin
 
 
