@@ -66,7 +66,7 @@ Default values for the Demo maps:
 *   password: xsolla
 *   project ID = 44056
 
-
+Follow the [[instructions|How-to-Try-Account-Linking-in-Demo]] to try the account linking feature.
 ## Installing the Plugin
 
 
