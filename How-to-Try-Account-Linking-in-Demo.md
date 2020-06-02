@@ -15,7 +15,7 @@ To try account linking in a demo project:
 4. Click **Account linking** in the demo map. The demo project will open in the default browser simulating the start of the application on another platform.
 5. Click **Create an account.**
 6. Specify **Email** and **Password**. Click **Accept and create.** 
-7. Select an item in the catalog and click **Buy on Xsolla**. Purchase the item using one of the [test bank cards](https://developers.xsolla.com/api/v1/buy-button/#api_store_ui_test_cards). Close the receipt.
+7. Select an item in the catalog and click **Buy on Xsolla**. Purchase the item using one of the [test bank cards](https://developers.xsolla.com/api/v2/buy-button/#api_store_ui_test_cards). Close the receipt.
 8. Click on the email at the top of the screen to open the menu. Click **Inventory**. Make sure that the purchased item is available in the inventory.
 9. <a name="s_9_getting_code"></a>Click **Get code**. Click **Request the code** in the opened window. Write down the received account linking code.
 10. Go to the UE demo map.
